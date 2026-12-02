@@ -118,11 +118,18 @@
     const other = "windows";
     const label = $("[data-os-label]");
     $("[data-download-other]").hidden = true;
-    if (OS === "mobile") {
-      label.textContent = "Get it for your computer";
-      $("[data-os-icon] use").setAttribute("href", "#i-download");
-      $("[data-mobile-note]").hidden = false;
-      $(".download-grid").hidden = true;
+    if (OS !== "windows") {
+      // A phone, a Mac, a Chromebook: SweetVocab in the browser (app.sweetvocab.com).
+      const main = $("[data-download]");
+      main.removeAttribute("data-download");
+      main.setAttribute("href", "https://app.sweetvocab.com");
+      label.textContent = "Open SweetVocab in your browser";
+      $("[data-os-icon] use").setAttribute("href", "#i-globe");
+      $("[data-web-app]").hidden = true;
+      if (OS === "mobile") {
+        $("[data-mobile-note]").hidden = false;
+        $(".download-grid").hidden = true;
+      }
     } else {
       label.textContent = "Download for Windows";
       $("[data-os-icon] use").setAttribute("href", "#i-windows");
