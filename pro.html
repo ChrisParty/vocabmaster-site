@@ -80,8 +80,10 @@
   //   opens over this page with the account number as custom data.
   // Both empty: the reseller line only, no button (never "soon").
   const CHECKOUT = { month: "", year: "" };
-  // Paddle dropped 2026-11-24 (its review never ended): Pro comes through the Microsoft Store.
-  const PADDLE = { token: "", month: "", year: "" };
+  // Paddle (the live account's two prices). Off while the token is empty: Paddle's
+  // review of the website was still open on 2 Dec 2026. Once approved, the
+  // client-side token (Paddle → Developer tools) goes in with tools/paddle_live.py token.
+  const PADDLE = { token: "", month: "pri_01m6dstdyacyry1hxp4mrtw94v", year: "pri_01m6dste3gyx7rd4n0xjag38zv" };
   // The visitor's currency (assets/js/prices.js); Paddle charges the same numbers there.
   const MONEY = window.SweetPrices || { month: "99 kr", year: "599 kr" };
   const PLANS = {
