@@ -9,9 +9,9 @@
   "use strict";
   var PRICES = {
     SEK: { month: "99 kr", year: "599 kr", zero: "0 kr", name: "Swedish kronor" },
-    USD: { month: "$9.99", year: "$79.99", zero: "$0", name: "US dollars" },
-    EUR: { month: "€8.99", year: "€69.99", zero: "€0", name: "euros" },
-    GBP: { month: "£7.99", year: "£59.99", zero: "£0", name: "British pounds" }
+    USD: { month: "$9.99", year: "$59.99", zero: "$0", name: "US dollars" },
+    EUR: { month: "€8.99", year: "€54.99", zero: "€0", name: "euros" },
+    GBP: { month: "£7.99", year: "£44.99", zero: "£0", name: "British pounds" }
   };
   var EURO = "AT BE BG HR CY EE FI FR DE GR IE IT LV LT LU MT NL PT SK SI ES MC SM AD".split(" ");
   var COUNTRY = { SE: "SEK", US: "USD", GB: "GBP" };
