@@ -1,0 +1,284 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Katakana chart: the 46 kana, voiced, combined and foreign sounds, with a quiz — SweetVocab</title>
+<meta name="description" content="The full katakana chart: the 46 basic kana, the voiced and combined ones, and the extra pairs for foreign words (ティ ファ ウェ), with romaji and a practice on the page.">
+<link rel="canonical" href="https://sweetvocab.com/katakana.html">
+<meta name="theme-color" content="#0b0f16">
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="icon" href="assets/img/favicon-32.png" type="image/png" sizes="32x32">
+<link rel="stylesheet" href="assets/css/fonts.css">
+<link rel="stylesheet" href="assets/css/site.css">
+<style>
+.al-jump { display: flex; flex-wrap: wrap; gap: 8px; margin: 14px 0 4px; }
+.al-jump a { padding: 5px 12px; border-radius: 999px; border: 1px solid rgba(255,255,255,.14); font-size: 15px; text-decoration: none; }
+.al-group, .al-quiz { scroll-margin-top: 84px; border: 1px solid rgba(255,255,255,.09); border-radius: 14px; padding: 20px 22px; margin: 22px 0; }
+.al-group h2, .al-quiz h2 { margin: 0 0 8px; font-size: 24px; }
+.al-group h2 small { font-size: 15px; color: var(--muted); font-weight: 500; margin-left: 6px; }
+.al-step { color: var(--soft); margin: 0 0 14px; }
+.doc ul.al-cards { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(118px, 1fr)); gap: 10px; }
+.doc ul.al-cards li { margin: 0; border-radius: 12px; background: rgba(255,255,255,.04); border: 1px solid rgba(255,255,255,.07); padding: 10px 10px 12px; text-align: center; display: flex; flex-direction: column; gap: 2px; }
+.al-sym { font-size: 30px; font-weight: 600; color: #fff; line-height: 1.25; }
+.al-rd { color: var(--blue-2); font-weight: 600; font-size: 15px; }
+.al-note { color: var(--muted); font-size: 13px; line-height: 1.35; margin-top: 2px; }
+.al-grid { width: 100%; max-width: 560px; border-collapse: separate; border-spacing: 6px; table-layout: fixed; }
+.al-grid th { color: var(--muted); font-weight: 600; font-size: 13px; }
+.al-grid td { text-align: center; border-radius: 10px; background: rgba(255,255,255,.04); border: 1px solid rgba(255,255,255,.07); padding: 6px 2px 7px; }
+.al-grid td span { display: block; }
+.al-grid td.al-gap { background: none; border: 0; }
+.al-grid .al-sym { font-size: 26px; }
+.al-grid sup, .al-foot sup { color: var(--blue-2); }
+.doc ul.al-foot { list-style: none; padding: 0; margin: 10px 0 0; color: var(--soft); font-size: 14px; }
+.doc ul.al-foot li { margin: 3px 0; }
+.al-foot > sup { float: left; margin-right: 6px; }
+.al-made { display: flex; align-items: center; gap: 18px; margin: 4px 0 12px; flex-wrap: wrap; }
+.al-block { font-size: 64px; font-weight: 700; color: #fff; line-height: 1; min-width: 80px; text-align: center; padding: 10px 14px; border-radius: 14px; background: rgba(59,130,246,.10); border: 1px solid rgba(96,165,250,.35); }
+.al-sum { font-size: 20px; color: var(--soft); }
+.al-sum b { color: var(--blue-2); }
+.al-pick-h { margin: 10px 0 6px; font-size: 13px; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); }
+.al-pick { display: flex; flex-wrap: wrap; gap: 6px; }
+.al-pick button, .al-opts button { font: inherit; color: #fff; cursor: pointer; border-radius: 10px; border: 1px solid rgba(255,255,255,.16); background: rgba(255,255,255,.06); }
+.al-pick button { font-size: 20px; min-width: 44px; padding: 4px 8px; }
+.al-pick button small { display: block; font-size: 11px; color: var(--muted); }
+.al-pick button[aria-pressed="true"] { border-color: var(--blue-2); background: rgba(59,130,246,.22); }
+.al-quiz { border-color: rgba(96,165,250,.35); background: rgba(59,130,246,.06); outline: none; }
+.al-sets { display: flex; flex-wrap: wrap; gap: 8px 16px; margin: 10px 0 16px; }
+.al-sets label { cursor: pointer; } .al-sets small { color: var(--muted); }
+.al-bar { height: 6px; border-radius: 6px; background: rgba(255,255,255,.08); overflow: hidden; }
+.al-bar span { display: block; height: 100%; width: 0; background: var(--blue-2); transition: width .3s; }
+.al-count { color: var(--muted); font-size: 14px; margin: 6px 0 10px; }
+.al-card { text-align: center; padding: 8px 0 4px; }
+.al-new { display: inline-block; margin: 0 0 4px; padding: 2px 10px; border-radius: 999px; font-size: 12px; letter-spacing: .08em; text-transform: uppercase; background: rgba(52,211,153,.15); color: #6ee7b7; }
+.al-big { font-size: 76px; font-weight: 700; color: #fff; margin: 4px 0 8px; line-height: 1.15; }
+.al-told { font-size: 20px; color: var(--soft); margin: 0 0 12px; }
+.al-told b { color: var(--blue-2); }
+.al-opts { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; max-width: 440px; margin: 0 auto; }
+.al-opts button { font-size: 20px; font-weight: 600; padding: 12px 8px; }
+.al-opts button:hover { border-color: var(--blue-2); }
+.al-opts button.right { border-color: rgba(52,211,153,.9); background: rgba(52,211,153,.18); }
+.al-opts button.wrong { border-color: rgba(248,113,113,.9); background: rgba(248,113,113,.14); }
+.al-said { min-height: 26px; margin: 12px 0 8px; color: var(--soft); }
+.al-said b { color: #fff; }
+.al-keys { color: var(--muted); font-size: 13px; margin: 14px 0 0; }
+.al-cta { margin: 34px 0 8px; padding: 22px; border-radius: 16px; border: 1px solid rgba(96,165,250,.35); background: rgba(59,130,246,.08); }
+.al-cta p { margin: 6px 0 14px; color: var(--soft); }
+.al-cta .btn { margin: 4px 8px 4px 0; }
+@media (max-width: 640px) { .al-group, .al-quiz { padding: 16px 12px; } .al-grid { border-spacing: 4px; } .al-grid .al-sym { font-size: 22px; } .al-big { font-size: 64px; } }
+</style>
+</head>
+<body class="doc-page">
+<header class="nav scrolled">
+  <a class="brand" href="./"><img src="assets/img/icon-64.png" alt="" width="34" height="34"><span>Sweet<b class="brand-vocab">Vocab</b></span></a>
+  <a class="btn btn-ghost btn-small nav-back" href="./">← Back to SweetVocab</a>
+</header>
+
+<main class="doc wrap">
+  <h1>Katakana chart: the 46 kana, voiced, combined and foreign sounds, with a quiz</h1>
+  <p>Japanese mixes three kinds of characters. Hiragana writes Japanese words and grammar, katakana writes foreign words and names, and kanji are Chinese characters for meanings. Learn hiragana first (46 symbols, one syllable each), then katakana: the same sounds, other shapes. Kanji are not learned here; they come word by word on your cards, always with the reading beside them.</p>
+  <p>Below: the chart, then a practice right on this page. The same practice is in <a href="https://app.sweetvocab.com">SweetVocab in your browser</a>, followed by your first words. 7 days free, no card.</p>
+  <nav class="al-jump" aria-label="On this page"><a href="#katakana">Katakana</a><a href="#voiced-katakana">Voiced katakana</a><a href="#katakana-combined">Katakana combined</a><a href="#katakana-for-foreign-sounds">Katakana for foreign sounds</a><a href="#small-marks">Small marks</a><a href="#practice">Practise</a></nav>
+
+  <section class="al-group" id="katakana">
+    <h2>Katakana <small>46</small></h2>
+    <p class="al-step">The same 46 sounds in katakana, used for foreign words and names. ー makes a vowel long: コーヒー kōhī.</p>
+    <table class="al-grid"><thead><tr><th>a</th><th>i</th><th>u</th><th>e</th><th>o</th></tr></thead><tbody><tr><td><span class="al-sym" lang="ja">ア</span><span class="al-rd">a</span></td><td><span class="al-sym" lang="ja">イ</span><span class="al-rd">i</span></td><td><span class="al-sym" lang="ja">ウ</span><span class="al-rd">u</span></td><td><span class="al-sym" lang="ja">エ</span><span class="al-rd">e</span></td><td><span class="al-sym" lang="ja">オ</span><span class="al-rd">o</span></td></tr><tr><td><span class="al-sym" lang="ja">カ</span><span class="al-rd">ka</span></td><td><span class="al-sym" lang="ja">キ</span><span class="al-rd">ki</span></td><td><span class="al-sym" lang="ja">ク</span><span class="al-rd">ku</span></td><td><span class="al-sym" lang="ja">ケ</span><span class="al-rd">ke</span></td><td><span class="al-sym" lang="ja">コ</span><span class="al-rd">ko</span></td></tr><tr><td><span class="al-sym" lang="ja">サ</span><span class="al-rd">sa</span></td><td><span class="al-sym" lang="ja">シ</span><span class="al-rd">shi</span></td><td><span class="al-sym" lang="ja">ス</span><span class="al-rd">su</span></td><td><span class="al-sym" lang="ja">セ</span><span class="al-rd">se</span></td><td><span class="al-sym" lang="ja">ソ</span><span class="al-rd">so</span></td></tr><tr><td><span class="al-sym" lang="ja">タ</span><span class="al-rd">ta</span></td><td><span class="al-sym" lang="ja">チ</span><span class="al-rd">chi</span></td><td><span class="al-sym" lang="ja">ツ</span><span class="al-rd">tsu</span></td><td><span class="al-sym" lang="ja">テ</span><span class="al-rd">te</span></td><td><span class="al-sym" lang="ja">ト</span><span class="al-rd">to</span></td></tr><tr><td><span class="al-sym" lang="ja">ナ</span><span class="al-rd">na</span></td><td><span class="al-sym" lang="ja">ニ</span><span class="al-rd">ni</span></td><td><span class="al-sym" lang="ja">ヌ</span><span class="al-rd">nu</span></td><td><span class="al-sym" lang="ja">ネ</span><span class="al-rd">ne</span></td><td><span class="al-sym" lang="ja">ノ</span><span class="al-rd">no</span></td></tr><tr><td><span class="al-sym" lang="ja">ハ</span><span class="al-rd">ha</span></td><td><span class="al-sym" lang="ja">ヒ</span><span class="al-rd">hi</span></td><td><span class="al-sym" lang="ja">フ</span><span class="al-rd">fu</span></td><td><span class="al-sym" lang="ja">ヘ</span><span class="al-rd">he</span></td><td><span class="al-sym" lang="ja">ホ</span><span class="al-rd">ho</span></td></tr><tr><td><span class="al-sym" lang="ja">マ</span><span class="al-rd">ma</span></td><td><span class="al-sym" lang="ja">ミ</span><span class="al-rd">mi</span></td><td><span class="al-sym" lang="ja">ム</span><span class="al-rd">mu</span></td><td><span class="al-sym" lang="ja">メ</span><span class="al-rd">me</span></td><td><span class="al-sym" lang="ja">モ</span><span class="al-rd">mo</span></td></tr><tr><td><span class="al-sym" lang="ja">ヤ</span><span class="al-rd">ya</span></td><td class="al-gap"></td><td><span class="al-sym" lang="ja">ユ</span><span class="al-rd">yu</span></td><td class="al-gap"></td><td><span class="al-sym" lang="ja">ヨ</span><span class="al-rd">yo</span></td></tr><tr><td><span class="al-sym" lang="ja">ラ</span><span class="al-rd">ra</span></td><td><span class="al-sym" lang="ja">リ</span><span class="al-rd">ri</span></td><td><span class="al-sym" lang="ja">ル</span><span class="al-rd">ru</span></td><td><span class="al-sym" lang="ja">レ</span><span class="al-rd">re</span></td><td><span class="al-sym" lang="ja">ロ</span><span class="al-rd">ro</span></td></tr><tr><td><span class="al-sym" lang="ja">ワ</span><span class="al-rd">wa</span></td><td class="al-gap"></td><td class="al-gap"></td><td class="al-gap"></td><td><span class="al-sym" lang="ja">ヲ</span><span class="al-rd">wo<sup>*</sup></span></td></tr><tr><td><span class="al-sym" lang="ja">ン</span><span class="al-rd">n</span></td><td class="al-gap"></td><td class="al-gap"></td><td class="al-gap"></td><td class="al-gap"></td></tr></tbody></table><ul class="al-foot"><sup>*</sup><li><span lang="ja">ヲ</span> wo — rare in katakana</li></ul>
+  </section>
+  <section class="al-group" id="voiced-katakana">
+    <h2>Voiced katakana <small>25</small></h2>
+    <p class="al-step">The same two marks: カ ka → ガ ga, ハ ha → パ pa.</p>
+    <table class="al-grid"><thead><tr><th>a</th><th>i</th><th>u</th><th>e</th><th>o</th></tr></thead><tbody><tr><td><span class="al-sym" lang="ja">ガ</span><span class="al-rd">ga</span></td><td><span class="al-sym" lang="ja">ギ</span><span class="al-rd">gi</span></td><td><span class="al-sym" lang="ja">グ</span><span class="al-rd">gu</span></td><td><span class="al-sym" lang="ja">ゲ</span><span class="al-rd">ge</span></td><td><span class="al-sym" lang="ja">ゴ</span><span class="al-rd">go</span></td></tr><tr><td><span class="al-sym" lang="ja">ザ</span><span class="al-rd">za</span></td><td><span class="al-sym" lang="ja">ジ</span><span class="al-rd">ji</span></td><td><span class="al-sym" lang="ja">ズ</span><span class="al-rd">zu</span></td><td><span class="al-sym" lang="ja">ゼ</span><span class="al-rd">ze</span></td><td><span class="al-sym" lang="ja">ゾ</span><span class="al-rd">zo</span></td></tr><tr><td><span class="al-sym" lang="ja">ダ</span><span class="al-rd">da</span></td><td><span class="al-sym" lang="ja">ヂ</span><span class="al-rd">ji<sup>*</sup></span></td><td><span class="al-sym" lang="ja">ヅ</span><span class="al-rd">zu<sup>*</sup></span></td><td><span class="al-sym" lang="ja">デ</span><span class="al-rd">de</span></td><td><span class="al-sym" lang="ja">ド</span><span class="al-rd">do</span></td></tr><tr><td><span class="al-sym" lang="ja">バ</span><span class="al-rd">ba</span></td><td><span class="al-sym" lang="ja">ビ</span><span class="al-rd">bi</span></td><td><span class="al-sym" lang="ja">ブ</span><span class="al-rd">bu</span></td><td><span class="al-sym" lang="ja">ベ</span><span class="al-rd">be</span></td><td><span class="al-sym" lang="ja">ボ</span><span class="al-rd">bo</span></td></tr><tr><td><span class="al-sym" lang="ja">パ</span><span class="al-rd">pa</span></td><td><span class="al-sym" lang="ja">ピ</span><span class="al-rd">pi</span></td><td><span class="al-sym" lang="ja">プ</span><span class="al-rd">pu</span></td><td><span class="al-sym" lang="ja">ペ</span><span class="al-rd">pe</span></td><td><span class="al-sym" lang="ja">ポ</span><span class="al-rd">po</span></td></tr></tbody></table><ul class="al-foot"><sup>*</sup><li><span lang="ja">ヂ</span> rare — ジ is the usual ji</li><li><span lang="ja">ヅ</span> rare — ズ is the usual zu</li></ul>
+  </section>
+  <section class="al-group" id="katakana-combined">
+    <h2>Katakana combined <small>33</small></h2>
+    <p class="al-step">Small ャ ュ ョ join the symbol before: キ + ャ = キャ kya.</p>
+    <table class="al-grid"><thead><tr><th>a</th><th>u</th><th>o</th></tr></thead><tbody><tr><td><span class="al-sym" lang="ja">キャ</span><span class="al-rd">kya</span></td><td><span class="al-sym" lang="ja">キュ</span><span class="al-rd">kyu</span></td><td><span class="al-sym" lang="ja">キョ</span><span class="al-rd">kyo</span></td></tr><tr><td><span class="al-sym" lang="ja">シャ</span><span class="al-rd">sha</span></td><td><span class="al-sym" lang="ja">シュ</span><span class="al-rd">shu</span></td><td><span class="al-sym" lang="ja">ショ</span><span class="al-rd">sho</span></td></tr><tr><td><span class="al-sym" lang="ja">チャ</span><span class="al-rd">cha</span></td><td><span class="al-sym" lang="ja">チュ</span><span class="al-rd">chu</span></td><td><span class="al-sym" lang="ja">チョ</span><span class="al-rd">cho</span></td></tr><tr><td><span class="al-sym" lang="ja">ニャ</span><span class="al-rd">nya</span></td><td><span class="al-sym" lang="ja">ニュ</span><span class="al-rd">nyu</span></td><td><span class="al-sym" lang="ja">ニョ</span><span class="al-rd">nyo</span></td></tr><tr><td><span class="al-sym" lang="ja">ヒャ</span><span class="al-rd">hya</span></td><td><span class="al-sym" lang="ja">ヒュ</span><span class="al-rd">hyu</span></td><td><span class="al-sym" lang="ja">ヒョ</span><span class="al-rd">hyo</span></td></tr><tr><td><span class="al-sym" lang="ja">ミャ</span><span class="al-rd">mya</span></td><td><span class="al-sym" lang="ja">ミュ</span><span class="al-rd">myu</span></td><td><span class="al-sym" lang="ja">ミョ</span><span class="al-rd">myo</span></td></tr><tr><td><span class="al-sym" lang="ja">リャ</span><span class="al-rd">rya</span></td><td><span class="al-sym" lang="ja">リュ</span><span class="al-rd">ryu</span></td><td><span class="al-sym" lang="ja">リョ</span><span class="al-rd">ryo</span></td></tr><tr><td><span class="al-sym" lang="ja">ギャ</span><span class="al-rd">gya</span></td><td><span class="al-sym" lang="ja">ギュ</span><span class="al-rd">gyu</span></td><td><span class="al-sym" lang="ja">ギョ</span><span class="al-rd">gyo</span></td></tr><tr><td><span class="al-sym" lang="ja">ジャ</span><span class="al-rd">ja</span></td><td><span class="al-sym" lang="ja">ジュ</span><span class="al-rd">ju</span></td><td><span class="al-sym" lang="ja">ジョ</span><span class="al-rd">jo</span></td></tr><tr><td><span class="al-sym" lang="ja">ビャ</span><span class="al-rd">bya</span></td><td><span class="al-sym" lang="ja">ビュ</span><span class="al-rd">byu</span></td><td><span class="al-sym" lang="ja">ビョ</span><span class="al-rd">byo</span></td></tr><tr><td><span class="al-sym" lang="ja">ピャ</span><span class="al-rd">pya</span></td><td><span class="al-sym" lang="ja">ピュ</span><span class="al-rd">pyu</span></td><td><span class="al-sym" lang="ja">ピョ</span><span class="al-rd">pyo</span></td></tr></tbody></table>
+  </section>
+  <section class="al-group" id="katakana-for-foreign-sounds">
+    <h2>Katakana for foreign sounds <small>15</small></h2>
+    <p class="al-step">Extra pairs for borrowed sounds: ティ ti (パーティー party), ファ fa, ウェ we.</p>
+    <ul class="al-cards"><li><span class="al-sym" lang="ja">ファ</span><span class="al-rd">fa</span><span class="al-note">ファン fan</span></li><li><span class="al-sym" lang="ja">フィ</span><span class="al-rd">fi</span></li><li><span class="al-sym" lang="ja">フェ</span><span class="al-rd">fe</span></li><li><span class="al-sym" lang="ja">フォ</span><span class="al-rd">fo</span><span class="al-note">フォーク fork</span></li><li><span class="al-sym" lang="ja">ティ</span><span class="al-rd">ti</span><span class="al-note">パーティー party</span></li><li><span class="al-sym" lang="ja">ディ</span><span class="al-rd">di</span></li><li><span class="al-sym" lang="ja">トゥ</span><span class="al-rd">tu</span></li><li><span class="al-sym" lang="ja">ドゥ</span><span class="al-rd">du</span></li><li><span class="al-sym" lang="ja">ウィ</span><span class="al-rd">wi</span></li><li><span class="al-sym" lang="ja">ウェ</span><span class="al-rd">we</span><span class="al-note">ウェブ web</span></li><li><span class="al-sym" lang="ja">ウォ</span><span class="al-rd">wo</span></li><li><span class="al-sym" lang="ja">ヴ</span><span class="al-rd">vu</span></li><li><span class="al-sym" lang="ja">シェ</span><span class="al-rd">she</span></li><li><span class="al-sym" lang="ja">ジェ</span><span class="al-rd">je</span></li><li><span class="al-sym" lang="ja">チェ</span><span class="al-rd">che</span><span class="al-note">チェック check</span></li></ul>
+  </section>
+  <section class="al-group" id="small-marks">
+    <h2>Small marks <small>5</small></h2>
+    <ul class="al-cards"><li><span class="al-sym" lang="ja">っ ッ</span><span class="al-rd">double</span><span class="al-note">small tsu: the next sound is doubled — きって kitte, カップ kappu</span></li><li><span class="al-sym" lang="ja">ー</span><span class="al-rd">long</span><span class="al-note">long vowel, mostly in katakana — コーヒー kōhī, ビール bīru</span></li><li><span class="al-sym" lang="ja">゛</span><span class="al-rd">voiced</span><span class="al-note">two dots: か ka → が ga, さ sa → ざ za, は ha → ば ba</span></li><li><span class="al-sym" lang="ja">゜</span><span class="al-rd">h → p</span><span class="al-note">a small circle: は ha → ぱ pa</span></li><li><span class="al-sym" lang="ja">ゃゅょ</span><span class="al-rd">ya yu yo</span><span class="al-note">small ya/yu/yo join the symbol before: き + ゃ = きゃ kya</span></li></ul>
+  </section>
+
+  <section class="al-quiz" id="practice" tabindex="-1" data-q="{&quot;groups&quot;: [[&quot;Katakana&quot;, [[&quot;ア&quot;, &quot;a&quot;, &quot;&quot;], [&quot;イ&quot;, &quot;i&quot;, &quot;&quot;], [&quot;ウ&quot;, &quot;u&quot;, &quot;&quot;], [&quot;エ&quot;, &quot;e&quot;, &quot;&quot;], [&quot;オ&quot;, &quot;o&quot;, &quot;&quot;], [&quot;カ&quot;, &quot;ka&quot;, &quot;&quot;], [&quot;キ&quot;, &quot;ki&quot;, &quot;&quot;], [&quot;ク&quot;, &quot;ku&quot;, &quot;&quot;], [&quot;ケ&quot;, &quot;ke&quot;, &quot;&quot;], [&quot;コ&quot;, &quot;ko&quot;, &quot;&quot;], [&quot;サ&quot;, &quot;sa&quot;, &quot;&quot;], [&quot;シ&quot;, &quot;shi&quot;, &quot;&quot;], [&quot;ス&quot;, &quot;su&quot;, &quot;&quot;], [&quot;セ&quot;, &quot;se&quot;, &quot;&quot;], [&quot;ソ&quot;, &quot;so&quot;, &quot;&quot;], [&quot;タ&quot;, &quot;ta&quot;, &quot;&quot;], [&quot;チ&quot;, &quot;chi&quot;, &quot;&quot;], [&quot;ツ&quot;, &quot;tsu&quot;, &quot;&quot;], [&quot;テ&quot;, &quot;te&quot;, &quot;&quot;], [&quot;ト&quot;, &quot;to&quot;, &quot;&quot;], [&quot;ナ&quot;, &quot;na&quot;, &quot;&quot;], [&quot;ニ&quot;, &quot;ni&quot;, &quot;&quot;], [&quot;ヌ&quot;, &quot;nu&quot;, &quot;&quot;], [&quot;ネ&quot;, &quot;ne&quot;, &quot;&quot;], [&quot;ノ&quot;, &quot;no&quot;, &quot;&quot;], [&quot;ハ&quot;, &quot;ha&quot;, &quot;&quot;], [&quot;ヒ&quot;, &quot;hi&quot;, &quot;&quot;], [&quot;フ&quot;, &quot;fu&quot;, &quot;&quot;], [&quot;ヘ&quot;, &quot;he&quot;, &quot;&quot;], [&quot;ホ&quot;, &quot;ho&quot;, &quot;&quot;], [&quot;マ&quot;, &quot;ma&quot;, &quot;&quot;], [&quot;ミ&quot;, &quot;mi&quot;, &quot;&quot;], [&quot;ム&quot;, &quot;mu&quot;, &quot;&quot;], [&quot;メ&quot;, &quot;me&quot;, &quot;&quot;], [&quot;モ&quot;, &quot;mo&quot;, &quot;&quot;], [&quot;ヤ&quot;, &quot;ya&quot;, &quot;&quot;], [&quot;ユ&quot;, &quot;yu&quot;, &quot;&quot;], [&quot;ヨ&quot;, &quot;yo&quot;, &quot;&quot;], [&quot;ラ&quot;, &quot;ra&quot;, &quot;&quot;], [&quot;リ&quot;, &quot;ri&quot;, &quot;&quot;], [&quot;ル&quot;, &quot;ru&quot;, &quot;&quot;], [&quot;レ&quot;, &quot;re&quot;, &quot;&quot;], [&quot;ロ&quot;, &quot;ro&quot;, &quot;&quot;], [&quot;ワ&quot;, &quot;wa&quot;, &quot;&quot;], [&quot;ヲ&quot;, &quot;wo&quot;, &quot;wo — rare in katakana&quot;], [&quot;ン&quot;, &quot;n&quot;, &quot;&quot;]]], [&quot;Katakana with ゛ ゜&quot;, [[&quot;ガ&quot;, &quot;ga&quot;, &quot;&quot;], [&quot;ギ&quot;, &quot;gi&quot;, &quot;&quot;], [&quot;グ&quot;, &quot;gu&quot;, &quot;&quot;], [&quot;ゲ&quot;, &quot;ge&quot;, &quot;&quot;], [&quot;ゴ&quot;, &quot;go&quot;, &quot;&quot;], [&quot;ザ&quot;, &quot;za&quot;, &quot;&quot;], [&quot;ジ&quot;, &quot;ji&quot;, &quot;&quot;], [&quot;ズ&quot;, &quot;zu&quot;, &quot;&quot;], [&quot;ゼ&quot;, &quot;ze&quot;, &quot;&quot;], [&quot;ゾ&quot;, &quot;zo&quot;, &quot;&quot;], [&quot;ダ&quot;, &quot;da&quot;, &quot;&quot;], [&quot;ヂ&quot;, &quot;ji&quot;, &quot;rare — ジ is the usual ji&quot;], [&quot;ヅ&quot;, &quot;zu&quot;, &quot;rare — ズ is the usual zu&quot;], [&quot;デ&quot;, &quot;de&quot;, &quot;&quot;], [&quot;ド&quot;, &quot;do&quot;, &quot;&quot;], [&quot;バ&quot;, &quot;ba&quot;, &quot;&quot;], [&quot;ビ&quot;, &quot;bi&quot;, &quot;&quot;], [&quot;ブ&quot;, &quot;bu&quot;, &quot;&quot;], [&quot;ベ&quot;, &quot;be&quot;, &quot;&quot;], [&quot;ボ&quot;, &quot;bo&quot;, &quot;&quot;], [&quot;パ&quot;, &quot;pa&quot;, &quot;&quot;], [&quot;ピ&quot;, &quot;pi&quot;, &quot;&quot;], [&quot;プ&quot;, &quot;pu&quot;, &quot;&quot;], [&quot;ペ&quot;, &quot;pe&quot;, &quot;&quot;], [&quot;ポ&quot;, &quot;po&quot;, &quot;&quot;]]], [&quot;Katakana combined&quot;, [[&quot;キャ&quot;, &quot;kya&quot;, &quot;&quot;], [&quot;キュ&quot;, &quot;kyu&quot;, &quot;&quot;], [&quot;キョ&quot;, &quot;kyo&quot;, &quot;&quot;], [&quot;シャ&quot;, &quot;sha&quot;, &quot;&quot;], [&quot;シュ&quot;, &quot;shu&quot;, &quot;&quot;], [&quot;ショ&quot;, &quot;sho&quot;, &quot;&quot;], [&quot;チャ&quot;, &quot;cha&quot;, &quot;&quot;], [&quot;チュ&quot;, &quot;chu&quot;, &quot;&quot;], [&quot;チョ&quot;, &quot;cho&quot;, &quot;&quot;], [&quot;ニャ&quot;, &quot;nya&quot;, &quot;&quot;], [&quot;ニュ&quot;, &quot;nyu&quot;, &quot;&quot;], [&quot;ニョ&quot;, &quot;nyo&quot;, &quot;&quot;], [&quot;ヒャ&quot;, &quot;hya&quot;, &quot;&quot;], [&quot;ヒュ&quot;, &quot;hyu&quot;, &quot;&quot;], [&quot;ヒョ&quot;, &quot;hyo&quot;, &quot;&quot;], [&quot;ミャ&quot;, &quot;mya&quot;, &quot;&quot;], [&quot;ミュ&quot;, &quot;myu&quot;, &quot;&quot;], [&quot;ミョ&quot;, &quot;myo&quot;, &quot;&quot;], [&quot;リャ&quot;, &quot;rya&quot;, &quot;&quot;], [&quot;リュ&quot;, &quot;ryu&quot;, &quot;&quot;], [&quot;リョ&quot;, &quot;ryo&quot;, &quot;&quot;], [&quot;ギャ&quot;, &quot;gya&quot;, &quot;&quot;], [&quot;ギュ&quot;, &quot;gyu&quot;, &quot;&quot;], [&quot;ギョ&quot;, &quot;gyo&quot;, &quot;&quot;], [&quot;ジャ&quot;, &quot;ja&quot;, &quot;&quot;], [&quot;ジュ&quot;, &quot;ju&quot;, &quot;&quot;], [&quot;ジョ&quot;, &quot;jo&quot;, &quot;&quot;], [&quot;ビャ&quot;, &quot;bya&quot;, &quot;&quot;], [&quot;ビュ&quot;, &quot;byu&quot;, &quot;&quot;], [&quot;ビョ&quot;, &quot;byo&quot;, &quot;&quot;], [&quot;ピャ&quot;, &quot;pya&quot;, &quot;&quot;], [&quot;ピュ&quot;, &quot;pyu&quot;, &quot;&quot;], [&quot;ピョ&quot;, &quot;pyo&quot;, &quot;&quot;]]], [&quot;Katakana for foreign sounds&quot;, [[&quot;ファ&quot;, &quot;fa&quot;, &quot;ファン fan&quot;], [&quot;フィ&quot;, &quot;fi&quot;, &quot;&quot;], [&quot;フェ&quot;, &quot;fe&quot;, &quot;&quot;], [&quot;フォ&quot;, &quot;fo&quot;, &quot;フォーク fork&quot;], [&quot;ティ&quot;, &quot;ti&quot;, &quot;パーティー party&quot;], [&quot;ディ&quot;, &quot;di&quot;, &quot;&quot;], [&quot;トゥ&quot;, &quot;tu&quot;, &quot;&quot;], [&quot;ドゥ&quot;, &quot;du&quot;, &quot;&quot;], [&quot;ウィ&quot;, &quot;wi&quot;, &quot;&quot;], [&quot;ウェ&quot;, &quot;we&quot;, &quot;ウェブ web&quot;], [&quot;ウォ&quot;, &quot;wo&quot;, &quot;&quot;], [&quot;ヴ&quot;, &quot;vu&quot;, &quot;&quot;], [&quot;シェ&quot;, &quot;she&quot;, &quot;&quot;], [&quot;ジェ&quot;, &quot;je&quot;, &quot;&quot;], [&quot;チェ&quot;, &quot;che&quot;, &quot;チェック check&quot;]]]], &quot;on&quot;: [&quot;Katakana&quot;]}">
+    <h2>Practise katakana right here</h2>
+    <div class="al-setup">
+      <p>Each new one is shown first, then asked. About five are in play at a time; three right in a row and it is
+        known, and the next one comes in. Nothing is saved: it lasts as long as this page is open.</p>
+      <div class="al-sets"><label><input type="checkbox" value="Katakana" checked> Katakana <small>46</small></label><label><input type="checkbox" value="Katakana with ゛ ゜"> Voiced katakana <small>25</small></label><label><input type="checkbox" value="Katakana combined"> Katakana combined <small>33</small></label><label><input type="checkbox" value="Katakana for foreign sounds"> Katakana for foreign sounds <small>15</small></label></div>
+      <button type="button" class="btn btn-primary al-start">Start</button>
+    </div>
+    <div class="al-play" hidden>
+      <div class="al-bar"><span></span></div>
+      <p class="al-count" aria-live="polite"></p>
+      <div class="al-card">
+        <p class="al-new" hidden>New</p>
+        <p class="al-big" lang="ja"></p>
+        <p class="al-told" hidden></p>
+        <div class="al-opts"></div>
+        <p class="al-said" aria-live="polite"></p>
+        <button type="button" class="btn btn-primary al-next" hidden>Next</button>
+      </div>
+      <p class="al-keys">Keys: 1 to 4 to answer, Enter for next. <a href="#practice" class="al-change">Change what to practise</a></p>
+    </div>
+  </section>
+  <div class="al-cta" id="more">
+    <h2>Then the words</h2>
+    <p>In SweetVocab each new kana is drawn stroke by stroke before it is asked, and you can write them on paper as you go. Then your first Japanese words, kana first, every kanji with its reading.</p>
+    <p>Next: <a href="hiragana.html">Hiragana chart</a> · <a href="japanese-words.html">20 first Japanese words, each with a memory trick</a> · <a href="japanese-grammar.html">Japanese grammar in ten patterns</a>.</p>
+    <a class="btn btn-primary" href="https://app.sweetvocab.com">Open SweetVocab in your browser</a>
+    <a class="btn btn-ghost" href="https://apps.microsoft.com/detail/9PL9X47P6K5N">Or get it for Windows</a>
+  </div>
+  <p class="muted">Other alphabets: <a href="korean-alphabet.html">Korean</a> · <a href="hiragana.html">Hiragana</a> · <a href="greek-alphabet.html">Greek</a> · <a href="russian-alphabet.html">Russian</a>.</p>
+</main>
+
+<footer class="footer">
+  <div class="wrap footer-grid">
+    <div><a class="brand" href="./"><img src="assets/img/icon-64.png" alt="" width="28" height="28"><span>Sweet<b class="brand-vocab">Vocab</b></span></a><p class="muted">Words that stay.</p></div>
+    <nav aria-label="Footer"><a href="./#features">Features</a><a href="./#pricing">Pricing</a><a href="./#faq">Questions</a><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a><a href="terms.html#refunds">Refunds</a><a href="mailto:support@sweetvocab.com">Contact</a><a href="./#download">Download</a></nav>
+  </div>
+</footer>
+<script>
+(function () {
+  var b = document.querySelector('.al-builder');
+  if (b) {
+    var k = JSON.parse(b.dataset.k);
+    function at(list, ch) { for (var i = 0; i < list.length; i++) if (list[i][0] === ch) return i; return 0; }
+    var pick = { c: at(k.c, 'ㅎ'), v: at(k.v, 'ㅏ'), f: at(k.f, 'ㄴ') };   // 한, as in the intro
+    var made = b.querySelector('.al-block'), sum = b.querySelector('.al-sum');
+    function draw() {
+      var c = k.c[pick.c], v = k.v[pick.v], f = k.f[pick.f];
+      made.textContent = String.fromCharCode(0xAC00 + (pick.c * 21 + pick.v) * 28 + f[1]);
+      var parts = [c[0], v[0]].concat(f[0] ? [f[0]] : []);
+      sum.innerHTML = '';
+      sum.appendChild(document.createTextNode(parts.join(' + ') + ' = ' + made.textContent + ' '));
+      var r = document.createElement('b'); r.textContent = '(' + (c[1] + v[1] + f[2]) + ')'; sum.appendChild(r);
+      b.querySelectorAll('.al-pick').forEach(function (row) {
+        Array.prototype.forEach.call(row.children, function (btn, i) { btn.setAttribute('aria-pressed', i === pick[row.dataset.part] ? 'true' : 'false'); });
+      });
+    }
+    b.querySelectorAll('.al-pick').forEach(function (row) {
+      var part = row.dataset.part;
+      k[part].forEach(function (item, i) {
+        var btn = document.createElement('button'); btn.type = 'button'; btn.lang = 'ko';
+        btn.textContent = item[0] || '—';
+        var s = document.createElement('small'); s.textContent = (part === 'f' ? item[2] : item[1]) || (part === 'f' ? 'none' : 'silent');
+        btn.appendChild(s);
+        btn.addEventListener('click', function () { pick[part] = i; draw(); });
+        row.appendChild(btn);
+      });
+    });
+    draw();
+  }
+
+  var q = document.querySelector('.al-quiz');
+  if (!q) return;
+  var data = JSON.parse(q.dataset.q), setup = q.querySelector('.al-setup'), play = q.querySelector('.al-play');
+  var big = q.querySelector('.al-big'), told = q.querySelector('.al-told'), isNew = q.querySelector('.al-new');
+  var opts = q.querySelector('.al-opts'), said = q.querySelector('.al-said'), next = q.querySelector('.al-next');
+  var bar = q.querySelector('.al-bar span'), count = q.querySelector('.al-count');
+  var STREAK = 3, IN_PLAY = 5;
+  var items, streak, seen, known, active, last, current, answered, lastWasNew;
+
+  function shuffle(a) { for (var i = a.length - 1; i > 0; i--) { var j = Math.floor(Math.random() * (i + 1)); var t = a[i]; a[i] = a[j]; a[j] = t; } return a; }
+  function nKnown() { return items.filter(function (x) { return known[x[0]]; }).length; }
+  function refill() {
+    for (var i = 0; i < items.length && active.length < IN_PLAY; i++) {
+      var s = items[i][0];
+      if (!known[s] && active.indexOf(s) < 0) active.push(s);
+    }
+  }
+  function find(s) { for (var i = 0; i < items.length; i++) if (items[i][0] === s) return items[i]; }
+  function status() {
+    var n = nKnown();
+    bar.style.width = (100 * n / items.length) + '%';
+    count.textContent = 'Known: ' + n + ' of ' + items.length;
+  }
+  function ask() {
+    answered = false; next.hidden = true; said.textContent = ''; opts.innerHTML = ''; told.hidden = true; isNew.hidden = true;
+    refill(); status();
+    if (!active.length) {
+      big.textContent = '🎉';
+      said.innerHTML = '';
+      said.appendChild(document.createTextNode('You know all ' + items.length + '! '));
+      var a = document.createElement('a'); a.href = '#more'; a.textContent = 'What next?'; said.appendChild(a);
+      return;
+    }
+    // New ones come in chart order, one at a time, with questions on the ones already shown in between.
+    var fresh = active.filter(function (s) { return !seen[s]; });
+    var shown = active.filter(function (s) { return seen[s] && s !== last; });
+    var done = items.filter(function (x) { return known[x[0]] && x[0] !== last; });
+    var s;
+    if (fresh.length && !(lastWasNew && shown.length) && (shown.length < 2 || Math.random() < 0.35)) s = fresh[0];
+    else if (done.length && Math.random() < 0.2) s = done[Math.floor(Math.random() * done.length)][0];
+    else if (shown.length) s = shown[Math.floor(Math.random() * shown.length)];
+    else s = fresh.length ? fresh[0] : active[0];
+    lastWasNew = !seen[s];
+    current = find(s); last = s; big.textContent = s;
+    if (!seen[s]) {                       // shown first, never asked cold
+      seen[s] = true; isNew.hidden = false; told.hidden = false;
+      told.innerHTML = '';
+      told.appendChild(document.createTextNode('sounds '));
+      var r = document.createElement('b'); r.textContent = current[1]; told.appendChild(r);
+      if (current[2]) told.appendChild(document.createTextNode(' · ' + current[2]));
+      next.textContent = 'Got it'; next.hidden = false; answered = true; next.focus({ preventScroll: true });
+      return;
+    }
+    var readings = [current[1]];
+    shuffle(items.slice()).forEach(function (x) { if (readings.length < 4 && readings.indexOf(x[1]) < 0) readings.push(x[1]); });
+    shuffle(readings).forEach(function (rd, i) {
+      var btn = document.createElement('button'); btn.type = 'button'; btn.textContent = rd; btn.dataset.n = i + 1;
+      btn.addEventListener('click', function () { answer(btn); });
+      opts.appendChild(btn);
+    });
+  }
+  function answer(btn) {
+    if (answered) return;
+    answered = true;
+    var s = current[0], right = btn.textContent === current[1];
+    Array.prototype.forEach.call(opts.children, function (o) { if (o.textContent === current[1]) o.classList.add('right'); });
+    said.innerHTML = '';
+    if (right) {
+      streak[s] = (streak[s] || 0) + 1;
+      if (streak[s] >= STREAK && !known[s]) { known[s] = true; active.splice(active.indexOf(s), 1); said.appendChild(document.createTextNode('Right, and now you know it ✓')); }
+      else said.appendChild(document.createTextNode('Right!'));
+      status();
+      setTimeout(ask, known[s] && streak[s] === STREAK ? 1100 : 650);
+    } else {
+      streak[s] = 0;
+      if (known[s]) { known[s] = false; active.push(s); }
+      btn.classList.add('wrong');
+      said.appendChild(document.createTextNode(s + ' is '));
+      var r = document.createElement('b'); r.textContent = current[1]; said.appendChild(r);
+      if (current[2]) said.appendChild(document.createTextNode(' · ' + current[2]));
+      status();
+      next.textContent = 'Next'; next.hidden = false; next.focus({ preventScroll: true });
+    }
+  }
+  next.addEventListener('click', ask);
+  q.addEventListener('keydown', function (ev) {
+    if (play.hidden) return;
+    if (ev.key === 'Enter' && !next.hidden) { ev.preventDefault(); ask(); return; }
+    var btn = opts.querySelector('[data-n="' + ev.key + '"]');
+    if (btn) { ev.preventDefault(); answer(btn); }
+  });
+  q.querySelector('.al-start').addEventListener('click', function () {
+    var on = Array.prototype.filter.call(q.querySelectorAll('.al-sets input'), function (c) { return c.checked; }).map(function (c) { return c.value; });
+    items = [];
+    data.groups.forEach(function (g) { if (on.indexOf(g[0]) >= 0) items = items.concat(g[1]); });
+    if (!items.length) return;
+    streak = {}; seen = {}; known = {}; active = []; last = null; lastWasNew = false;
+    setup.hidden = true; play.hidden = false; q.focus({ preventScroll: true }); ask();
+    q.scrollIntoView({ behavior: 'smooth', block: 'start' });
+  });
+  q.querySelector('.al-change').addEventListener('click', function () { play.hidden = true; setup.hidden = false; });
+})();
+</script>
+<!-- Cloudflare Web Analytics: counts visits, no cookies --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "7ece1514978f46a5b0374c6bc75b33ec"}'></script>
+</body>
+</html>
