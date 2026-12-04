@@ -1,0 +1,280 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Russian alphabet: 33 letters, the false friends, and a quiz — SweetVocab</title>
+<meta name="description" content="The 33 Russian letters in the order that is easiest to learn: the ones like English, the false friends (В Н Р С У Х), new shapes, new sounds and the two signs, with a quiz.">
+<link rel="canonical" href="https://sweetvocab.com/russian-alphabet.html">
+<meta name="theme-color" content="#0b0f16">
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="icon" href="assets/img/favicon-32.png" type="image/png" sizes="32x32">
+<link rel="stylesheet" href="assets/css/fonts.css">
+<link rel="stylesheet" href="assets/css/site.css">
+<style>
+.al-jump { display: flex; flex-wrap: wrap; gap: 8px; margin: 14px 0 4px; }
+.al-jump a { padding: 5px 12px; border-radius: 999px; border: 1px solid rgba(255,255,255,.14); font-size: 15px; text-decoration: none; }
+.al-group, .al-quiz { scroll-margin-top: 84px; border: 1px solid rgba(255,255,255,.09); border-radius: 14px; padding: 20px 22px; margin: 22px 0; }
+.al-group h2, .al-quiz h2 { margin: 0 0 8px; font-size: 24px; }
+.al-group h2 small { font-size: 15px; color: var(--muted); font-weight: 500; margin-left: 6px; }
+.al-step { color: var(--soft); margin: 0 0 14px; }
+.doc ul.al-cards { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(118px, 1fr)); gap: 10px; }
+.doc ul.al-cards li { margin: 0; border-radius: 12px; background: rgba(255,255,255,.04); border: 1px solid rgba(255,255,255,.07); padding: 10px 10px 12px; text-align: center; display: flex; flex-direction: column; gap: 2px; }
+.al-sym { font-size: 30px; font-weight: 600; color: #fff; line-height: 1.25; }
+.al-rd { color: var(--blue-2); font-weight: 600; font-size: 15px; }
+.al-note { color: var(--muted); font-size: 13px; line-height: 1.35; margin-top: 2px; }
+.al-grid { width: 100%; max-width: 560px; border-collapse: separate; border-spacing: 6px; table-layout: fixed; }
+.al-grid th { color: var(--muted); font-weight: 600; font-size: 13px; }
+.al-grid td { text-align: center; border-radius: 10px; background: rgba(255,255,255,.04); border: 1px solid rgba(255,255,255,.07); padding: 6px 2px 7px; }
+.al-grid td span { display: block; }
+.al-grid td.al-gap { background: none; border: 0; }
+.al-grid .al-sym { font-size: 26px; }
+.al-grid sup, .al-foot sup { color: var(--blue-2); }
+.doc ul.al-foot { list-style: none; padding: 0; margin: 10px 0 0; color: var(--soft); font-size: 14px; }
+.doc ul.al-foot li { margin: 3px 0; }
+.al-foot > sup { float: left; margin-right: 6px; }
+.al-made { display: flex; align-items: center; gap: 18px; margin: 4px 0 12px; flex-wrap: wrap; }
+.al-block { font-size: 64px; font-weight: 700; color: #fff; line-height: 1; min-width: 80px; text-align: center; padding: 10px 14px; border-radius: 14px; background: rgba(59,130,246,.10); border: 1px solid rgba(96,165,250,.35); }
+.al-sum { font-size: 20px; color: var(--soft); }
+.al-sum b { color: var(--blue-2); }
+.al-pick-h { margin: 10px 0 6px; font-size: 13px; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); }
+.al-pick { display: flex; flex-wrap: wrap; gap: 6px; }
+.al-pick button, .al-opts button { font: inherit; color: #fff; cursor: pointer; border-radius: 10px; border: 1px solid rgba(255,255,255,.16); background: rgba(255,255,255,.06); }
+.al-pick button { font-size: 20px; min-width: 44px; padding: 4px 8px; }
+.al-pick button small { display: block; font-size: 11px; color: var(--muted); }
+.al-pick button[aria-pressed="true"] { border-color: var(--blue-2); background: rgba(59,130,246,.22); }
+.al-quiz { border-color: rgba(96,165,250,.35); background: rgba(59,130,246,.06); outline: none; }
+.al-sets { display: flex; flex-wrap: wrap; gap: 8px 16px; margin: 10px 0 16px; }
+.al-sets label { cursor: pointer; } .al-sets small { color: var(--muted); }
+.al-bar { height: 6px; border-radius: 6px; background: rgba(255,255,255,.08); overflow: hidden; }
+.al-bar span { display: block; height: 100%; width: 0; background: var(--blue-2); transition: width .3s; }
+.al-count { color: var(--muted); font-size: 14px; margin: 6px 0 10px; }
+.al-card { text-align: center; padding: 8px 0 4px; }
+.al-new { display: inline-block; margin: 0 0 4px; padding: 2px 10px; border-radius: 999px; font-size: 12px; letter-spacing: .08em; text-transform: uppercase; background: rgba(52,211,153,.15); color: #6ee7b7; }
+.al-big { font-size: 76px; font-weight: 700; color: #fff; margin: 4px 0 8px; line-height: 1.15; }
+.al-told { font-size: 20px; color: var(--soft); margin: 0 0 12px; }
+.al-told b { color: var(--blue-2); }
+.al-opts { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; max-width: 440px; margin: 0 auto; }
+.al-opts button { font-size: 20px; font-weight: 600; padding: 12px 8px; }
+.al-opts button:hover { border-color: var(--blue-2); }
+.al-opts button.right { border-color: rgba(52,211,153,.9); background: rgba(52,211,153,.18); }
+.al-opts button.wrong { border-color: rgba(248,113,113,.9); background: rgba(248,113,113,.14); }
+.al-said { min-height: 26px; margin: 12px 0 8px; color: var(--soft); }
+.al-said b { color: #fff; }
+.al-keys { color: var(--muted); font-size: 13px; margin: 14px 0 0; }
+.al-cta { margin: 34px 0 8px; padding: 22px; border-radius: 16px; border: 1px solid rgba(96,165,250,.35); background: rgba(59,130,246,.08); }
+.al-cta p { margin: 6px 0 14px; color: var(--soft); }
+.al-cta .btn { margin: 4px 8px 4px 0; }
+@media (max-width: 640px) { .al-group, .al-quiz { padding: 16px 12px; } .al-grid { border-spacing: 4px; } .al-grid .al-sym { font-size: 22px; } .al-big { font-size: 64px; } }
+</style>
+</head>
+<body class="doc-page">
+<header class="nav scrolled">
+  <a class="brand" href="./"><img src="assets/img/icon-64.png" alt="" width="34" height="34"><span>Sweet<b class="brand-vocab">Vocab</b></span></a>
+  <a class="btn btn-ghost btn-small nav-back" href="./">← Back to SweetVocab</a>
+</header>
+
+<main class="doc wrap">
+  <h1>The Russian alphabet: 33 letters, the false friends, and a quiz</h1>
+  <p>Thirty-three letters, and you know some already: А, К, М, О and Т look and sound as in English. Others are false friends — В is v, Н is n, Р is r, С is s, У is u, Х is a throaty kh. The rest are new shapes (Б b, Д d, Ж zh, Ш sh, Я ya) and two signs with no sound of their own. The letters do not show which syllable is stressed: your words show it in the reading (molokó), and an o without the stress sounds like a.</p>
+  <p>Below: the chart, then a practice right on this page. The same practice is in <a href="https://app.sweetvocab.com">SweetVocab in your browser</a>, followed by your first words. 7 days free, no card.</p>
+  <nav class="al-jump" aria-label="On this page"><a href="#like-english">Like English</a><a href="#false-friends">False friends</a><a href="#new-shapes">New shapes</a><a href="#new-sounds">New sounds</a><a href="#signs">Signs</a><a href="#practice">Practise</a></nav>
+
+  <section class="al-group" id="like-english">
+    <h2>Like English <small>6</small></h2>
+    <ul class="al-cards"><li><span class="al-sym" lang="ru">А а</span><span class="al-rd">a</span><span class="al-note">as in &#x27;father&#x27;</span></li><li><span class="al-sym" lang="ru">К к</span><span class="al-rd">k</span></li><li><span class="al-sym" lang="ru">М м</span><span class="al-rd">m</span></li><li><span class="al-sym" lang="ru">О о</span><span class="al-rd">o</span><span class="al-note">sounds like a when not stressed</span></li><li><span class="al-sym" lang="ru">Т т</span><span class="al-rd">t</span></li><li><span class="al-sym" lang="ru">Е е</span><span class="al-rd">ye</span><span class="al-note">ye at the start (есть yest&#x27;); after a letter it softens, e: нет nyet</span></li></ul>
+  </section>
+  <section class="al-group" id="false-friends">
+    <h2>False friends <small>6</small></h2>
+    <ul class="al-cards"><li><span class="al-sym" lang="ru">В в</span><span class="al-rd">v</span><span class="al-note">looks like B, sounds v</span></li><li><span class="al-sym" lang="ru">Н н</span><span class="al-rd">n</span><span class="al-note">looks like H, sounds n</span></li><li><span class="al-sym" lang="ru">Р р</span><span class="al-rd">r</span><span class="al-note">looks like P, a rolled r</span></li><li><span class="al-sym" lang="ru">С с</span><span class="al-rd">s</span><span class="al-note">looks like C, sounds s</span></li><li><span class="al-sym" lang="ru">У у</span><span class="al-rd">u</span><span class="al-note">looks like y, sounds u as in &#x27;rule&#x27;</span></li><li><span class="al-sym" lang="ru">Х х</span><span class="al-rd">kh</span><span class="al-note">looks like X, a throaty h</span></li></ul>
+  </section>
+  <section class="al-group" id="new-shapes">
+    <h2>New shapes <small>11</small></h2>
+    <ul class="al-cards"><li><span class="al-sym" lang="ru">Б б</span><span class="al-rd">b</span></li><li><span class="al-sym" lang="ru">Г г</span><span class="al-rd">g</span><span class="al-note">as in &#x27;go&#x27;</span></li><li><span class="al-sym" lang="ru">Д д</span><span class="al-rd">d</span></li><li><span class="al-sym" lang="ru">З з</span><span class="al-rd">z</span></li><li><span class="al-sym" lang="ru">И и</span><span class="al-rd">i</span><span class="al-note">ee as in &#x27;see&#x27;</span></li><li><span class="al-sym" lang="ru">Й й</span><span class="al-rd">y</span><span class="al-note">short, as in &#x27;boy&#x27;</span></li><li><span class="al-sym" lang="ru">Л л</span><span class="al-rd">l</span></li><li><span class="al-sym" lang="ru">П п</span><span class="al-rd">p</span></li><li><span class="al-sym" lang="ru">Ф ф</span><span class="al-rd">f</span></li><li><span class="al-sym" lang="ru">Э э</span><span class="al-rd">e</span><span class="al-note">e as in &#x27;met&#x27;</span></li><li><span class="al-sym" lang="ru">Ё ё</span><span class="al-rd">yo</span><span class="al-note">always stressed; often written without its dots</span></li></ul>
+  </section>
+  <section class="al-group" id="new-sounds">
+    <h2>New sounds <small>8</small></h2>
+    <ul class="al-cards"><li><span class="al-sym" lang="ru">Ж ж</span><span class="al-rd">zh</span><span class="al-note">as s in &#x27;pleasure&#x27;</span></li><li><span class="al-sym" lang="ru">Ц ц</span><span class="al-rd">ts</span><span class="al-note">as in &#x27;cats&#x27;</span></li><li><span class="al-sym" lang="ru">Ч ч</span><span class="al-rd">ch</span><span class="al-note">as in &#x27;chair&#x27;</span></li><li><span class="al-sym" lang="ru">Ш ш</span><span class="al-rd">sh</span></li><li><span class="al-sym" lang="ru">Щ щ</span><span class="al-rd">shch</span><span class="al-note">a long, soft sh</span></li><li><span class="al-sym" lang="ru">Ы ы</span><span class="al-rd">y</span><span class="al-note">an i said with the tongue pulled back</span></li><li><span class="al-sym" lang="ru">Ю ю</span><span class="al-rd">yu</span><span class="al-note">as in &#x27;you&#x27;</span></li><li><span class="al-sym" lang="ru">Я я</span><span class="al-rd">ya</span><span class="al-note">as in &#x27;yard&#x27;</span></li></ul>
+  </section>
+  <section class="al-group" id="signs">
+    <h2>Signs <small>2</small></h2>
+    <ul class="al-cards"><li><span class="al-sym" lang="ru">Ь ь</span><span class="al-rd">soft sign</span><span class="al-note">no sound: softens the letter before it — мать mat&#x27;</span></li><li><span class="al-sym" lang="ru">Ъ ъ</span><span class="al-rd">hard sign</span><span class="al-note">no sound: keeps two sounds apart — объект obyekt</span></li></ul>
+  </section>
+
+  <section class="al-quiz" id="practice" tabindex="-1" data-q="{&quot;groups&quot;: [[&quot;Like English&quot;, [[&quot;А а&quot;, &quot;a&quot;, &quot;as in &#x27;father&#x27;&quot;], [&quot;К к&quot;, &quot;k&quot;, &quot;&quot;], [&quot;М м&quot;, &quot;m&quot;, &quot;&quot;], [&quot;О о&quot;, &quot;o&quot;, &quot;sounds like a when not stressed&quot;], [&quot;Т т&quot;, &quot;t&quot;, &quot;&quot;], [&quot;Е е&quot;, &quot;ye&quot;, &quot;ye at the start (есть yest&#x27;); after a letter it softens, e: нет nyet&quot;]]], [&quot;False friends&quot;, [[&quot;В в&quot;, &quot;v&quot;, &quot;looks like B, sounds v&quot;], [&quot;Н н&quot;, &quot;n&quot;, &quot;looks like H, sounds n&quot;], [&quot;Р р&quot;, &quot;r&quot;, &quot;looks like P, a rolled r&quot;], [&quot;С с&quot;, &quot;s&quot;, &quot;looks like C, sounds s&quot;], [&quot;У у&quot;, &quot;u&quot;, &quot;looks like y, sounds u as in &#x27;rule&#x27;&quot;], [&quot;Х х&quot;, &quot;kh&quot;, &quot;looks like X, a throaty h&quot;]]], [&quot;New shapes&quot;, [[&quot;Б б&quot;, &quot;b&quot;, &quot;&quot;], [&quot;Г г&quot;, &quot;g&quot;, &quot;as in &#x27;go&#x27;&quot;], [&quot;Д д&quot;, &quot;d&quot;, &quot;&quot;], [&quot;З з&quot;, &quot;z&quot;, &quot;&quot;], [&quot;И и&quot;, &quot;i&quot;, &quot;ee as in &#x27;see&#x27;&quot;], [&quot;Й й&quot;, &quot;y&quot;, &quot;short, as in &#x27;boy&#x27;&quot;], [&quot;Л л&quot;, &quot;l&quot;, &quot;&quot;], [&quot;П п&quot;, &quot;p&quot;, &quot;&quot;], [&quot;Ф ф&quot;, &quot;f&quot;, &quot;&quot;], [&quot;Э э&quot;, &quot;e&quot;, &quot;e as in &#x27;met&#x27;&quot;], [&quot;Ё ё&quot;, &quot;yo&quot;, &quot;always stressed; often written without its dots&quot;]]], [&quot;New sounds&quot;, [[&quot;Ж ж&quot;, &quot;zh&quot;, &quot;as s in &#x27;pleasure&#x27;&quot;], [&quot;Ц ц&quot;, &quot;ts&quot;, &quot;as in &#x27;cats&#x27;&quot;], [&quot;Ч ч&quot;, &quot;ch&quot;, &quot;as in &#x27;chair&#x27;&quot;], [&quot;Ш ш&quot;, &quot;sh&quot;, &quot;&quot;], [&quot;Щ щ&quot;, &quot;shch&quot;, &quot;a long, soft sh&quot;], [&quot;Ы ы&quot;, &quot;y&quot;, &quot;an i said with the tongue pulled back&quot;], [&quot;Ю ю&quot;, &quot;yu&quot;, &quot;as in &#x27;you&#x27;&quot;], [&quot;Я я&quot;, &quot;ya&quot;, &quot;as in &#x27;yard&#x27;&quot;]]], [&quot;Signs&quot;, [[&quot;Ь ь&quot;, &quot;soft sign&quot;, &quot;no sound: softens the letter before it — мать mat&#x27;&quot;], [&quot;Ъ ъ&quot;, &quot;hard sign&quot;, &quot;no sound: keeps two sounds apart — объект obyekt&quot;]]]], &quot;on&quot;: [&quot;Like English&quot;, &quot;False friends&quot;, &quot;New shapes&quot;, &quot;New sounds&quot;, &quot;Signs&quot;]}">
+    <h2>Practise the Russian alphabet right here</h2>
+    <div class="al-setup">
+      <p>Each new one is shown first, then asked. About five are in play at a time; three right in a row and it is
+        known, and the next one comes in. Nothing is saved: it lasts as long as this page is open.</p>
+      <div class="al-sets"><label><input type="checkbox" value="Like English" checked> Like English <small>6</small></label><label><input type="checkbox" value="False friends" checked> False friends <small>6</small></label><label><input type="checkbox" value="New shapes" checked> New shapes <small>11</small></label><label><input type="checkbox" value="New sounds" checked> New sounds <small>8</small></label><label><input type="checkbox" value="Signs" checked> Signs <small>2</small></label></div>
+      <button type="button" class="btn btn-primary al-start">Start</button>
+    </div>
+    <div class="al-play" hidden>
+      <div class="al-bar"><span></span></div>
+      <p class="al-count" aria-live="polite"></p>
+      <div class="al-card">
+        <p class="al-new" hidden>New</p>
+        <p class="al-big" lang="ru"></p>
+        <p class="al-told" hidden></p>
+        <div class="al-opts"></div>
+        <p class="al-said" aria-live="polite"></p>
+        <button type="button" class="btn btn-primary al-next" hidden>Next</button>
+      </div>
+      <p class="al-keys">Keys: 1 to 4 to answer, Enter for next. <a href="#practice" class="al-change">Change what to practise</a></p>
+    </div>
+  </section>
+  <div class="al-cta" id="more">
+    <h2>Then the words</h2>
+    <p>In SweetVocab the letters come a few at a time, the familiar ones first: each new one is shown before it is asked, and a letter you miss comes back more often. Then your first Russian words, each with its stress shown in the reading.</p>
+    <p>Next: <a href="russian-words.html">20 first Russian words, each with a memory trick</a>.</p>
+    <a class="btn btn-primary" href="https://app.sweetvocab.com">Open SweetVocab in your browser</a>
+    <a class="btn btn-ghost" href="https://apps.microsoft.com/detail/9PL9X47P6K5N">Or get it for Windows</a>
+  </div>
+  <p class="muted">Other alphabets: <a href="korean-alphabet.html">Korean</a> · <a href="hiragana.html">Hiragana</a> · <a href="katakana.html">Katakana</a> · <a href="greek-alphabet.html">Greek</a>.</p>
+</main>
+
+<footer class="footer">
+  <div class="wrap footer-grid">
+    <div><a class="brand" href="./"><img src="assets/img/icon-64.png" alt="" width="28" height="28"><span>Sweet<b class="brand-vocab">Vocab</b></span></a><p class="muted">Words that stay.</p></div>
+    <nav aria-label="Footer"><a href="./#features">Features</a><a href="./#pricing">Pricing</a><a href="./#faq">Questions</a><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a><a href="terms.html#refunds">Refunds</a><a href="mailto:support@sweetvocab.com">Contact</a><a href="./#download">Download</a></nav>
+  </div>
+</footer>
+<script>
+(function () {
+  var b = document.querySelector('.al-builder');
+  if (b) {
+    var k = JSON.parse(b.dataset.k);
+    function at(list, ch) { for (var i = 0; i < list.length; i++) if (list[i][0] === ch) return i; return 0; }
+    var pick = { c: at(k.c, 'ㅎ'), v: at(k.v, 'ㅏ'), f: at(k.f, 'ㄴ') };   // 한, as in the intro
+    var made = b.querySelector('.al-block'), sum = b.querySelector('.al-sum');
+    function draw() {
+      var c = k.c[pick.c], v = k.v[pick.v], f = k.f[pick.f];
+      made.textContent = String.fromCharCode(0xAC00 + (pick.c * 21 + pick.v) * 28 + f[1]);
+      var parts = [c[0], v[0]].concat(f[0] ? [f[0]] : []);
+      sum.innerHTML = '';
+      sum.appendChild(document.createTextNode(parts.join(' + ') + ' = ' + made.textContent + ' '));
+      var r = document.createElement('b'); r.textContent = '(' + (c[1] + v[1] + f[2]) + ')'; sum.appendChild(r);
+      b.querySelectorAll('.al-pick').forEach(function (row) {
+        Array.prototype.forEach.call(row.children, function (btn, i) { btn.setAttribute('aria-pressed', i === pick[row.dataset.part] ? 'true' : 'false'); });
+      });
+    }
+    b.querySelectorAll('.al-pick').forEach(function (row) {
+      var part = row.dataset.part;
+      k[part].forEach(function (item, i) {
+        var btn = document.createElement('button'); btn.type = 'button'; btn.lang = 'ko';
+        btn.textContent = item[0] || '—';
+        var s = document.createElement('small'); s.textContent = (part === 'f' ? item[2] : item[1]) || (part === 'f' ? 'none' : 'silent');
+        btn.appendChild(s);
+        btn.addEventListener('click', function () { pick[part] = i; draw(); });
+        row.appendChild(btn);
+      });
+    });
+    draw();
+  }
+
+  var q = document.querySelector('.al-quiz');
+  if (!q) return;
+  var data = JSON.parse(q.dataset.q), setup = q.querySelector('.al-setup'), play = q.querySelector('.al-play');
+  var big = q.querySelector('.al-big'), told = q.querySelector('.al-told'), isNew = q.querySelector('.al-new');
+  var opts = q.querySelector('.al-opts'), said = q.querySelector('.al-said'), next = q.querySelector('.al-next');
+  var bar = q.querySelector('.al-bar span'), count = q.querySelector('.al-count');
+  var STREAK = 3, IN_PLAY = 5;
+  var items, streak, seen, known, active, last, current, answered, lastWasNew;
+
+  function shuffle(a) { for (var i = a.length - 1; i > 0; i--) { var j = Math.floor(Math.random() * (i + 1)); var t = a[i]; a[i] = a[j]; a[j] = t; } return a; }
+  function nKnown() { return items.filter(function (x) { return known[x[0]]; }).length; }
+  function refill() {
+    for (var i = 0; i < items.length && active.length < IN_PLAY; i++) {
+      var s = items[i][0];
+      if (!known[s] && active.indexOf(s) < 0) active.push(s);
+    }
+  }
+  function find(s) { for (var i = 0; i < items.length; i++) if (items[i][0] === s) return items[i]; }
+  function status() {
+    var n = nKnown();
+    bar.style.width = (100 * n / items.length) + '%';
+    count.textContent = 'Known: ' + n + ' of ' + items.length;
+  }
+  function ask() {
+    answered = false; next.hidden = true; said.textContent = ''; opts.innerHTML = ''; told.hidden = true; isNew.hidden = true;
+    refill(); status();
+    if (!active.length) {
+      big.textContent = '🎉';
+      said.innerHTML = '';
+      said.appendChild(document.createTextNode('You know all ' + items.length + '! '));
+      var a = document.createElement('a'); a.href = '#more'; a.textContent = 'What next?'; said.appendChild(a);
+      return;
+    }
+    // New ones come in chart order, one at a time, with questions on the ones already shown in between.
+    var fresh = active.filter(function (s) { return !seen[s]; });
+    var shown = active.filter(function (s) { return seen[s] && s !== last; });
+    var done = items.filter(function (x) { return known[x[0]] && x[0] !== last; });
+    var s;
+    if (fresh.length && !(lastWasNew && shown.length) && (shown.length < 2 || Math.random() < 0.35)) s = fresh[0];
+    else if (done.length && Math.random() < 0.2) s = done[Math.floor(Math.random() * done.length)][0];
+    else if (shown.length) s = shown[Math.floor(Math.random() * shown.length)];
+    else s = fresh.length ? fresh[0] : active[0];
+    lastWasNew = !seen[s];
+    current = find(s); last = s; big.textContent = s;
+    if (!seen[s]) {                       // shown first, never asked cold
+      seen[s] = true; isNew.hidden = false; told.hidden = false;
+      told.innerHTML = '';
+      told.appendChild(document.createTextNode('sounds '));
+      var r = document.createElement('b'); r.textContent = current[1]; told.appendChild(r);
+      if (current[2]) told.appendChild(document.createTextNode(' · ' + current[2]));
+      next.textContent = 'Got it'; next.hidden = false; answered = true; next.focus({ preventScroll: true });
+      return;
+    }
+    var readings = [current[1]];
+    shuffle(items.slice()).forEach(function (x) { if (readings.length < 4 && readings.indexOf(x[1]) < 0) readings.push(x[1]); });
+    shuffle(readings).forEach(function (rd, i) {
+      var btn = document.createElement('button'); btn.type = 'button'; btn.textContent = rd; btn.dataset.n = i + 1;
+      btn.addEventListener('click', function () { answer(btn); });
+      opts.appendChild(btn);
+    });
+  }
+  function answer(btn) {
+    if (answered) return;
+    answered = true;
+    var s = current[0], right = btn.textContent === current[1];
+    Array.prototype.forEach.call(opts.children, function (o) { if (o.textContent === current[1]) o.classList.add('right'); });
+    said.innerHTML = '';
+    if (right) {
+      streak[s] = (streak[s] || 0) + 1;
+      if (streak[s] >= STREAK && !known[s]) { known[s] = true; active.splice(active.indexOf(s), 1); said.appendChild(document.createTextNode('Right, and now you know it ✓')); }
+      else said.appendChild(document.createTextNode('Right!'));
+      status();
+      setTimeout(ask, known[s] && streak[s] === STREAK ? 1100 : 650);
+    } else {
+      streak[s] = 0;
+      if (known[s]) { known[s] = false; active.push(s); }
+      btn.classList.add('wrong');
+      said.appendChild(document.createTextNode(s + ' is '));
+      var r = document.createElement('b'); r.textContent = current[1]; said.appendChild(r);
+      if (current[2]) said.appendChild(document.createTextNode(' · ' + current[2]));
+      status();
+      next.textContent = 'Next'; next.hidden = false; next.focus({ preventScroll: true });
+    }
+  }
+  next.addEventListener('click', ask);
+  q.addEventListener('keydown', function (ev) {
+    if (play.hidden) return;
+    if (ev.key === 'Enter' && !next.hidden) { ev.preventDefault(); ask(); return; }
+    var btn = opts.querySelector('[data-n="' + ev.key + '"]');
+    if (btn) { ev.preventDefault(); answer(btn); }
+  });
+  q.querySelector('.al-start').addEventListener('click', function () {
+    var on = Array.prototype.filter.call(q.querySelectorAll('.al-sets input'), function (c) { return c.checked; }).map(function (c) { return c.value; });
+    items = [];
+    data.groups.forEach(function (g) { if (on.indexOf(g[0]) >= 0) items = items.concat(g[1]); });
+    if (!items.length) return;
+    streak = {}; seen = {}; known = {}; active = []; last = null; lastWasNew = false;
+    setup.hidden = true; play.hidden = false; q.focus({ preventScroll: true }); ask();
+    q.scrollIntoView({ behavior: 'smooth', block: 'start' });
+  });
+  q.querySelector('.al-change').addEventListener('click', function () { play.hidden = true; setup.hidden = false; });
+})();
+</script>
+<!-- Cloudflare Web Analytics: counts visits, no cookies --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "7ece1514978f46a5b0374c6bc75b33ec"}'></script>
+</body>
+</html>

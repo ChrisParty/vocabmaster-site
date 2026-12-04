@@ -725,6 +725,8 @@ h2 { font-family: var(--serif); font-variation-settings: "opsz" 144; font-size: 
 .footer-grid { display: grid; grid-template-columns: 1fr auto; gap: 18px 40px; align-items: start; }
 .footer nav { display: flex; flex-wrap: wrap; gap: 22px; }
 .footer nav a { color: var(--muted); font-size: 14.5px; }
+.footer nav.footer-free { grid-column: 1 / -1; gap: 8px 18px; padding-top: 14px; border-top: 1px solid rgba(255,255,255,.07); }
+.footer-free span { color: var(--muted); font-size: 14.5px; font-weight: 600; }
 .footer .muted { margin: 8px 0 0; font-size: 14px; font-family: var(--serif); font-style: italic; }
 .credits { grid-column: 1 / -1; margin: 10px 0 0; font-size: 13px; color: var(--faint); }
 .credits a { color: var(--muted); }
