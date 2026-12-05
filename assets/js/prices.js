@@ -1,10 +1,9 @@
-/* What Pro costs.
-   Since 2026-11-27 Pro is bought inside the app, from the Microsoft Store:
-   Microsoft is the seller and sets each country's own price from the Swedish
-   one, so no table here can say what someone in Berlin pays — the Store's own
-   window does, before they pay. The site therefore shows the Swedish prices
-   and says so. The country table below is kept for the day a web checkout
-   returns; nothing reads it while STORE is true. */
+/* What Pro costs, in the visitor's own money (Mike, 5 Dec 2026: "the price in the
+   website is in KR most people dont even know what KR is").
+   The same four price lists Paddle charges on the web (USD / EUR / GBP / SEK); the
+   Windows app's Microsoft Store window shows its own country price before paying.
+   Sweden sees kronor, the euro countries euros, the UK pounds, everyone else US
+   dollars. ?currency=USD (or EUR, GBP, SEK) shows one list, to check the page. */
 (function () {
   "use strict";
   var PRICES = {
@@ -64,15 +63,12 @@
     return american ? "US" : "";
   }
 
-  // Pro is sold in the Microsoft Store: one price list, Microsoft converts it.
-  var STORE = true;
-  var code = STORE ? "SEK" : (COUNTRY[country()] || "USD");
+  var asked = /[?&]currency=(SEK|USD|EUR|GBP)(?:&|$)/i.exec(location.search);
+  var code = asked ? asked[1].toUpperCase() : (COUNTRY[country()] || "USD");
   var p = PRICES[code];
   window.SweetPrices = {
     currency: code, month: p.month, year: p.year, zero: p.zero,
-    note: STORE
-      ? "Prices in " + p.name + ". Pro is bought inside SweetVocab, from the Microsoft Store: it shows the price in your own currency before you pay."
-      : "Prices in " + p.name + ". The exact price in your currency is shown before you pay, through our reseller Paddle.com."
+    note: "Prices in " + p.name + ". You see the exact price in your own currency before you pay."
   };
 
   function fill() {
