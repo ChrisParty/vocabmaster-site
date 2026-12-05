@@ -15,7 +15,8 @@
 .al-jump { display: flex; flex-wrap: wrap; gap: 8px; margin: 14px 0 4px; }
 .al-jump a { padding: 5px 12px; border-radius: 999px; border: 1px solid rgba(255,255,255,.14); font-size: 15px; text-decoration: none; }
 .al-group, .al-quiz { scroll-margin-top: 84px; border: 1px solid rgba(255,255,255,.09); border-radius: 14px; padding: 20px 22px; margin: 22px 0; }
-.al-group h2, .al-quiz h2 { margin: 0 0 8px; font-size: 24px; }
+/* the site's h2 is drawn for 36-60 px ("opsz" 144, tighter letters): at 24 px it crowds, so these use the size's own shapes */
+.al-group h2, .al-quiz h2 { margin: 0 0 8px; font-size: 24px; font-variation-settings: normal; letter-spacing: 0; }
 .al-group h2 small { font-size: 15px; color: var(--muted); font-weight: 500; margin-left: 6px; }
 .al-step { color: var(--soft); margin: 0 0 14px; }
 .doc ul.al-cards { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(118px, 1fr)); gap: 10px; }
