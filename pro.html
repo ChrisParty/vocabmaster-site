@@ -46,7 +46,7 @@
     <article class="plan plan-pro">
       <span class="plan-flag">Pro</span>
       <h3>SweetVocab Pro</h3>
-      <p class="price"><b data-price>599 kr</b><span data-per>a year</span></p>
+      <p class="price"><b data-price>$59.99</b><span data-per>a year</span></p>
       <p class="plan-lede" data-price-note>Paid once a year — half the monthly price.</p>
       <ul class="checks">
         <li><svg class="ico" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" d="m5 12.5 4.5 4.5L19 7.5"/></svg><span>New AI-written words every day — up to 1,200 a month</span></li>
@@ -85,9 +85,9 @@
   // Paddle has approved sweetvocab.com (Settings → Website approval; "In review"
   // on 2 Dec 2026): before that a live checkout would refuse to open.
   const PADDLE = { token: "live_783c7896a12982bab331878e3e4", month: "pri_01m6dstdyacyry1hxp4mrtw94v", year: "pri_01m6dste3gyx7rd4n0xjag38zv" };  // Paddle approved sweetvocab.com on 3 Dec 2026
-  // The prices shown (assets/js/prices.js, kronor while STORE is true). Paddle charges
+  // The prices shown (assets/js/prices.js, the visitor's own currency). Paddle charges
   // its own price per country (USD / EUR / GBP set in Paddle) and shows it before paying.
-  const MONEY = window.SweetPrices || { month: "99 kr", year: "599 kr" };
+  const MONEY = window.SweetPrices || { month: "$9.99", year: "$59.99" };
   const PLANS = {
     month: [MONEY.month, "a month", "Cancel any time. Your words stay yours."],
     year: [MONEY.year, "a year", "Paid once a year — half the monthly price."],
