@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>SweetVocab — learn words that stay</title>
-<meta name="description" content="A vocabulary trainer for Windows. Every new word gets a memory trick, a real example and a reading you can say — then comes back just before you'd forget it. Seventeen languages: Spanish, French, German, Italian, Portuguese, Dutch, Swedish, Norwegian, Danish, Finnish, Polish, Russian, Greek, Korean, Japanese, Chinese and English. 7 days free.">
+<meta name="description" content="A vocabulary trainer for Windows and any browser. Every new word gets a memory trick, a real example and a reading you can say — then comes back just before you'd forget it. Nineteen languages: Spanish, French, German, Italian, Portuguese, Romanian, Dutch, Swedish, Norwegian, Danish, Finnish, Polish, Czech, Russian, Greek, Korean, Japanese, Chinese and English. 7 days free.">
 <meta name="theme-color" content="#0b0f16">
 <link rel="canonical" href="https://sweetvocab.com/">
 <link rel="icon" href="favicon.ico" sizes="any">
@@ -12,7 +12,7 @@
 <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
 <meta property="og:type" content="website">
 <meta property="og:title" content="SweetVocab — learn words that stay">
-<meta property="og:description" content="Memory tricks, real examples and reviews timed just before you'd forget. Seventeen languages, explained in yours. 7 days free.">
+<meta property="og:description" content="Memory tricks, real examples and reviews timed just before you'd forget. Nineteen languages, explained in yours. 7 days free.">
 <meta property="og:image" content="https://sweetvocab.com/assets/img/og.png">
 <meta property="og:url" content="https://sweetvocab.com/">
 <meta name="twitter:card" content="summary_large_image">
@@ -27,7 +27,7 @@
   "name": "SweetVocab",
   "operatingSystem": "Windows",
   "applicationCategory": "EducationalApplication",
-  "description": "A vocabulary trainer with memory tricks, real examples and spaced repetition. Spanish, French, German, Italian, Portuguese, Dutch, Swedish, Norwegian, Danish, Finnish, Polish, Russian, Greek, Korean, Japanese, Chinese and English.",
+  "description": "A vocabulary trainer with memory tricks, real examples and spaced repetition. Spanish, French, German, Italian, Portuguese, Romanian, Dutch, Swedish, Norwegian, Danish, Finnish, Polish, Czech, Russian, Greek, Korean, Japanese, Chinese and English.",
   "offers": [
     {"@type": "Offer", "name": "Pro, monthly", "price": "9.99", "priceCurrency": "USD"},
     {"@type": "Offer", "name": "Pro, yearly", "price": "59.99", "priceCurrency": "USD"},
@@ -79,6 +79,8 @@
   <symbol id="flag-fi" viewBox="0 0 18 11"><rect width="18" height="11" fill="#fff"/><rect x="5" width="3" height="11" fill="#003580"/><rect y="4" width="18" height="3" fill="#003580"/></symbol>
   <symbol id="flag-pl" viewBox="0 0 8 5"><rect width="8" height="5" fill="#dc143c"/><rect width="8" height="2.5" fill="#fff"/></symbol>
   <symbol id="flag-ru" viewBox="0 0 9 6"><rect width="9" height="6" fill="#d52b1e"/><rect width="9" height="4" fill="#0039a6"/><rect width="9" height="2" fill="#fff"/></symbol>
+  <symbol id="flag-cs" viewBox="0 0 30 20"><rect width="30" height="20" fill="#d7141a"/><rect width="30" height="10" fill="#fff"/><path d="M0 0 15 10 0 20z" fill="#11457e"/></symbol>
+  <symbol id="flag-ro" viewBox="0 0 3 2"><rect width="3" height="2" fill="#ce1126"/><rect width="2" height="2" fill="#fcd116"/><rect width="1" height="2" fill="#002b7f"/></symbol>
   <symbol id="flag-sv" viewBox="0 0 16 10"><rect width="16" height="10" fill="#006aa7"/><rect x="5" width="2" height="10" fill="#fecc00"/><rect y="4" width="16" height="2" fill="#fecc00"/></symbol>
   <symbol id="flag-en" viewBox="0 0 60 30">
     <clipPath id="uk-clip"><path d="M30 15h30v15zv15H0zH0V0zV0h30z"/></clipPath>
@@ -393,7 +395,7 @@
 <section class="section langs" id="languages">
   <div class="wrap">
     <p class="entry center reveal"><b>pol·y·glot</b> <i>n.</i> — someone with more than one language. Soon: you.</p>
-    <h2 class="center reveal">Seventeen languages.<br><span class="muted-h">Explained in yours.</span></h2>
+    <h2 class="center reveal">Nineteen languages.<br><span class="muted-h">Explained in yours.</span></h2>
     <div class="lang-grid">
       <article class="lang-card reveal" style="--hue: #cd2e3a">
         <svg class="flag"><use href="#flag-ko"/></svg>
@@ -465,6 +467,11 @@
         <p class="hello" lang="pl">Cześć!</p><p class="hello-read">cheshch</p>
         <h3>Polish</h3><p class="lang-note">With ą, ę, ł, ś, ż and the rest one click away</p>
       </article>
+      <article class="lang-card reveal" style="--hue: #11457e">
+        <svg class="flag"><use href="#flag-cs"/></svg>
+        <p class="hello" lang="cs">Ahoj!</p><p class="hello-read">AH-hoy</p>
+        <h3>Czech</h3><p class="lang-note">With č, ř, š, ž and the rest one click away</p>
+      </article>
       <article class="lang-card reveal" style="--hue: #009246">
         <svg class="flag"><use href="#flag-it"/></svg>
         <p class="hello" lang="it">Ciao!</p><p class="hello-read">chow</p>
@@ -474,6 +481,11 @@
         <svg class="flag"><use href="#flag-pt"/></svg>
         <p class="hello" lang="pt">Olá!</p><p class="hello-read">oh-LAH</p>
         <h3>Portuguese</h3><p class="lang-note">With ã, õ and ç one click away</p>
+      </article>
+      <article class="lang-card reveal" style="--hue: #002b7f">
+        <svg class="flag"><use href="#flag-ro"/></svg>
+        <p class="hello" lang="ro">Salut!</p><p class="hello-read">sah-LOOT</p>
+        <h3>Romanian</h3><p class="lang-note">Every noun with its un or o</p>
       </article>
       <article class="lang-card reveal" style="--hue: #3b82f6">
         <svg class="flag"><use href="#flag-en"/></svg>
@@ -561,7 +573,7 @@
       <details class="reveal"><summary>Do I need to be online?</summary>
         <p>Studying, quizzes, the alphabet and your progress all work without internet. New words, stories, conversations and Say it are written by the AI, so they need a connection.</p></details>
       <details class="reveal"><summary>Which languages can I learn?</summary>
-        <p>Spanish, French, German, Italian, Portuguese, Dutch, Swedish, Norwegian, Danish, Finnish, Polish, Russian, Greek, Korean, Japanese, Chinese (Mandarin) and English — each explained in any of the others. You can learn up to three at a time, each with its own words and progress.</p></details>
+        <p>Spanish, French, German, Italian, Portuguese, Romanian, Dutch, Swedish, Norwegian, Danish, Finnish, Polish, Czech, Russian, Greek, Korean, Japanese, Chinese (Mandarin) and English — each explained in any of the others. Czech and Romanian are in the browser version. You can learn up to three at a time, each with its own words and progress.</p></details>
       <details class="reveal"><summary>What happens after the 7 days?</summary>
         <p>Choose Pro to keep the AI features. If you don't, nothing is lost: every word you made stays yours, and reviewing, quizzes, the alphabet, your streak and your badges stay free.</p></details>
       <details class="reveal"><summary>How are the cards written?</summary>
