@@ -1,5 +1,5 @@
-/* What Pro costs, in the visitor's own money (Mike, 5 Dec 2026: "the price in the
-   website is in KR most people dont even know what KR is").
+/* What Pro costs, in the visitor's own money (5 Dec 2026: a price in kronor means
+   nothing to most visitors).
    The same four price lists Paddle charges on the web (USD / EUR / GBP / SEK); the
    Windows app's Microsoft Store window shows its own country price before paying.
    Sweden sees kronor, the euro countries euros, the UK pounds, everyone else US
