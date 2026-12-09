@@ -1,11 +1,11 @@
 {
-  "version": "1.5.2",
-  "url": "https://github.com/ChrisParty/vocabmaster-site/releases/download/v1.5.2/SweetVocab-1.5.2.zip",
-  "sha256": "7b51c04cb907aff78f657979f63333128304955f7d9f7fbe090b94b50a5e3576",
+  "version": "1.6.0",
+  "url": "https://github.com/ChrisParty/vocabmaster-site/releases/download/v1.6.0/SweetVocab-1.6.0.zip",
+  "sha256": "b7609411e14c57e02ff1b4512ad2f9246ddb97c0e87aa7de540d49ee86ce8c68",
   "setup": {
-    "url": "https://github.com/ChrisParty/vocabmaster-site/releases/download/v1.5.2/SweetVocab-Setup-1.5.2.exe",
-    "sha256": "4b44e3c5e97cbedd9771e80dd20ef6937e9aaff4287174455c755ee88ee5cd3c"
+    "url": "https://github.com/ChrisParty/vocabmaster-site/releases/download/v1.6.0/SweetVocab-Setup-1.6.0.exe",
+    "sha256": "e84861a22c0189b47b3b59805ed13fdb5a2941706a2ac77464af7a6f1bb79bd0"
   },
-  "notes": "Pro can now be bought in the app, from the Microsoft Store",
-  "published": "2026-11-27"
+  "notes": "Natural voice for every word, Czech and Romanian, clearer Add words and Progress",
+  "published": "2026-12-09"
 }
