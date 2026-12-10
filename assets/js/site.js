@@ -430,7 +430,8 @@
       example: "Meeting her on that train was pure serendipity.", exReading: "", exTr: "",
       trick: "Serendip, an old name for Sri Lanka: three princes from there kept finding lucky things they weren't looking for." },
   ];
-  const WHEN = ["later in this round", "in 3 days", "in 7 days", "in 2 weeks"];
+  // The app's own words for a word seen twice before (srs.previews: Hard 7 days, Good 15, Easy 20).
+  const WHEN = ["later in this round", "in 7 days", "in 2 weeks", "in 3 weeks"];
 
   function setupDemo() {
     const stage = $("[data-demo]");
