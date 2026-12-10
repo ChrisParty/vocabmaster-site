@@ -1,11 +1,11 @@
 {
-  "version": "1.6.0",
-  "url": "https://github.com/ChrisParty/vocabmaster-site/releases/download/v1.6.0/SweetVocab-1.6.0.zip",
-  "sha256": "b7609411e14c57e02ff1b4512ad2f9246ddb97c0e87aa7de540d49ee86ce8c68",
+  "version": "1.6.1",
+  "url": "https://github.com/ChrisParty/vocabmaster-site/releases/download/v1.6.1/SweetVocab-1.6.1.zip",
+  "sha256": "9f0db820ba9092ca2077c6b6d3899f22b344032ea8aeded99b9fdd7fc261e108",
   "setup": {
-    "url": "https://github.com/ChrisParty/vocabmaster-site/releases/download/v1.6.0/SweetVocab-Setup-1.6.0.exe",
-    "sha256": "e84861a22c0189b47b3b59805ed13fdb5a2941706a2ac77464af7a6f1bb79bd0"
+    "url": "https://github.com/ChrisParty/vocabmaster-site/releases/download/v1.6.1/SweetVocab-Setup-1.6.1.exe",
+    "sha256": "8dccb5fcfa60e736d2f434c4d68d844bd642e9c06dd8203e73d2d0fb3545ca84"
   },
-  "notes": "Natural voice for every word, Czech and Romanian, clearer Add words and Progress",
-  "published": "2026-12-09"
+  "notes": "Grammar for Japanese, Korean, Swedish and English, month calendars on Progress, and a clear word when a free week or a gift of Pro ends",
+  "published": "2026-12-10"
 }
