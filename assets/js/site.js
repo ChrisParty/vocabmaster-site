@@ -430,7 +430,7 @@
       example: "Meeting her on that train was pure serendipity.", exReading: "", exTr: "",
       trick: "Serendip, an old name for Sri Lanka: three princes from there kept finding lucky things they weren't looking for." },
   ];
-  const WHEN = ["later in this round", "in 3 days", "in 1 week", "in 2 weeks"];
+  const WHEN = ["later in this round", "in 3 days", "in 7 days", "in 2 weeks"];
 
   function setupDemo() {
     const stage = $("[data-demo]");
